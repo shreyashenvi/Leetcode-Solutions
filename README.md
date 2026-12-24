@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/shreyashenvi/Leetcode-Solutions/tree/master/0066-plus-one) |
 | [0079-word-search](https://github.com/shreyashenvi/Leetcode-Solutions/tree/master/0079-word-search) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/shreyashenvi/Leetcode-Solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0088-merge-sorted-array](https://github.com/shreyashenvi/Leetcode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/shreyashenvi/Leetcode-Solutions/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shreyashenvi/Leetcode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0219-contains-duplicate-ii](https://github.com/shreyashenvi/Leetcode-Solutions/tree/master/0219-contains-duplicate-ii) |
@@ -45,12 +46,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/shreyashenvi/Leetcode-Solutions/tree/master/0015-3sum) |
+| [0088-merge-sorted-array](https://github.com/shreyashenvi/Leetcode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/shreyashenvi/Leetcode-Solutions/tree/master/0242-valid-anagram) |
 ## Two Pointers
 |  |
 | ------- |
 | [0015-3sum](https://github.com/shreyashenvi/Leetcode-Solutions/tree/master/0015-3sum) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/shreyashenvi/Leetcode-Solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0088-merge-sorted-array](https://github.com/shreyashenvi/Leetcode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0344-reverse-string](https://github.com/shreyashenvi/Leetcode-Solutions/tree/master/0344-reverse-string) |
 ## Backtracking
 |  |
