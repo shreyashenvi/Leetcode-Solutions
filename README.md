@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0079-word-search](https://github.com/shreyashenvi/Leetcode-Solutions/tree/master/0079-word-search) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/shreyashenvi/Leetcode-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Math
 |  |
@@ -26,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0079-word-search](https://github.com/shreyashenvi/Leetcode-Solutions/tree/master/0079-word-search) |
 | [0242-valid-anagram](https://github.com/shreyashenvi/Leetcode-Solutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/shreyashenvi/Leetcode-Solutions/tree/master/0344-reverse-string) |
 ## Sorting
@@ -36,4 +38,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/shreyashenvi/Leetcode-Solutions/tree/master/0344-reverse-string) |
+## Backtracking
+|  |
+| ------- |
+| [0079-word-search](https://github.com/shreyashenvi/Leetcode-Solutions/tree/master/0079-word-search) |
+## Depth-First Search
+|  |
+| ------- |
+| [0079-word-search](https://github.com/shreyashenvi/Leetcode-Solutions/tree/master/0079-word-search) |
+## Matrix
+|  |
+| ------- |
+| [0079-word-search](https://github.com/shreyashenvi/Leetcode-Solutions/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
